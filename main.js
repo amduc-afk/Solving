@@ -125,9 +125,12 @@ const PRIVATE = ['home', 'skills', 'settings'], GUEST = ['mode', 'login', 'regis
 async function render() {
   const parts = (location.hash.slice(1).split('?')[0] || '/').split('/').filter(Boolean);
   const k = parts[0] || '';
+  if (S.session && !S.profile) {
+    await refresh();
+    if (!S.profile) { await auth.signOut(); S.session = null; toast(t('err.no_profile')); }
+  }
   if (PRIVATE.includes(k) && !S.session) return go('/login');
   if (GUEST.includes(k) && S.session) return go('/home');
-  if (PRIVATE.includes(k) && !S.profile) return go('/login');
   let view = R[k];
   if (k === 'categories' && parts[1]) view = () => (parts[2] === 'missions' ? catMissions(parts[1]) : cats(parts[1]));
   try {

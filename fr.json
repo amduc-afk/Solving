@@ -46,7 +46,7 @@
  "err.email_not_confirmed": "Confirmez d'abord votre email grâce au lien reçu.",
  "err.already_registered": "Un compte existe déjà avec cet email.",
  "err.weak_password": "Mot de passe trop faible ou refusé.",
- "err.rate": "Trop de tentatives. Réessayez dans quelques minutes.",
+ "err.rate": "Trop d'emails envoyés pour le moment. Réessayez dans une heure.",
  "err.generic": "Une erreur est survenue. Réessayez.",
  "hello": "Bonjour",
  "wallet_available": "Solde disponible",
@@ -127,5 +127,7 @@
  "cat.administration": "Administration",
  "cat.administration.gestion-administrative": "Gestion administrative",
  "cat.administration.support-client": "Support client",
- "cat.administration.assistance-virtuelle": "Assistance virtuelle"
+ "cat.administration.assistance-virtuelle": "Assistance virtuelle",
+ "err.email_refused": "Cette adresse email est refusée par le service d'envoi. Utilisez une adresse réelle que vous possédez.",
+ "err.no_profile": "Votre profil est introuvable. Reconnectez-vous ou créez un nouveau compte."
 }

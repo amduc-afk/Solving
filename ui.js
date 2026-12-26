@@ -40,7 +40,7 @@ export function toast(msg) {
 export const errMsg = (e) => {
   const m = (e?.message || '').toLowerCase();
   return t(m.includes('invalid login') ? 'err.invalid_login' : m.includes('not confirmed') ? 'err.email_not_confirmed'
-    : m.includes('already') ? 'err.already_registered' : m.includes('password') ? 'err.weak_password'
+    : m.includes('is invalid') ? 'err.email_refused' : m.includes('already') ? 'err.already_registered' : m.includes('password') ? 'err.weak_password'
     : m.includes('rate') ? 'err.rate' : 'err.generic');
 };
 
